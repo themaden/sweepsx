@@ -1,0 +1,9 @@
+node_modules/
+app/.next/
+relayer/node_modules/
+contracts/out/
+contracts/cache/
+.env
+.env.local
+relayer/.env
+client/.env
